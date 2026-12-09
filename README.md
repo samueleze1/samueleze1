@@ -121,7 +121,6 @@ A hands-on Kubernetes project focused on creating and structuring an Nginx Pod m
 **Technologies:** Kubernetes, YAML, Nginx, Git, GitHub
 Repository: https://github.com/samueleze1/YAML-Architect.git
 
-## Projects & DevOps Training
 
 ### 1. PipeIt Weekend – CI/CD Pipeline Automation
 
