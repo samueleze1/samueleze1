@@ -164,9 +164,6 @@ Built and deployed a containerised Python application to Azure Container Apps us
 
 
 
-
-🔗 [View Repository](https://github.com/samueleze1/YAML-Architect)
-
 ---
 
 # 🤝 Open Source Contributions
