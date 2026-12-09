@@ -119,6 +119,51 @@ A hands-on YAML project covering YAML fundamentals, nested structures, lists, da
 A hands-on Kubernetes project focused on creating and structuring an Nginx Pod manifest using YAML, with practical experience in Kubernetes configuration, YAML syntax, Git, and GitHub.
 
 **Technologies:** Kubernetes, YAML, Nginx, Git, GitHub
+Repository: https://github.com/samueleze1/YAML-Architect.git
+
+## Projects & DevOps Training
+
+### 1. PipeIt Weekend – CI/CD Pipeline Automation
+
+**Training Provider:** SKILL.SCH
+
+Built a CI/CD pipeline using GitHub Actions as part of the PipeIt Weekend practical DevOps training.
+
+**What I worked on:**
+- Created GitHub Actions workflows for automated pipeline execution.
+- Configured workflows to run on pushes, pull requests, scheduled runs, and manual triggers.
+- Built a reusable composite GitHub Action to generate a dynamic status page.
+- Used GitHub Pages to publish the generated website.
+- Added a basic shell-based validation test to the pipeline.
+
+**Technologies:** GitHub Actions, YAML, Bash, GitHub Pages.
+
+**Links:**
+- [Project Repository](https://github.com/samueleze1/2.-Repository-name-pipeit-weekend)
+- [PipeIt Certificate – SKILL.SCH](https://skill-sch.com/certificate/pipeit-f3ab4939804b)
+
+---
+
+### 2. ShipIt Weekend – Automated Azure Deployment
+
+Built and deployed a containerised Python application to Azure Container Apps using an automated GitHub Actions workflow.
+
+**What I worked on:**
+- Containerised a Python application using Docker.
+- Created a GitHub Actions workflow to build and publish Docker images to GitHub Container Registry.
+- Automated deployment to Azure Container Apps using Azure CLI.
+- Configured GitHub Secrets for Azure authentication.
+- Verified the deployed application through its HTTP endpoint.
+
+**Technologies:** Microsoft Azure, Azure Container Apps, Docker, GitHub Actions, GitHub Container Registry, Python, Azure CLI.
+
+**Links:**
+- [Project Repository](https://github.com/samueleze1/shipit-app)
+- [ShipIt Certificate – SKILL.SCH](https://skill-sch.com/certificate/shipit-f3ab4939804b)
+
+
+
+
 
 🔗 [View Repository](https://github.com/samueleze1/YAML-Architect)
 
