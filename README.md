@@ -122,7 +122,9 @@ A hands-on Kubernetes project focused on creating and structuring an Nginx Pod m
 Repository: https://github.com/samueleze1/YAML-Architect.git
 
 
-### 1. PipeIt Weekend – CI/CD Pipeline Automation
+
+
+###  PipeIt Weekend – CI/CD Pipeline Automation
 
 **Training Provider:** SKILL.SCH
 
@@ -143,7 +145,7 @@ Built a CI/CD pipeline using GitHub Actions as part of the PipeIt Weekend practi
 
 ---
 
-### 2. ShipIt Weekend – Automated Azure Deployment
+###  ShipIt Weekend – Automated Azure Deployment
 
 Built and deployed a containerised Python application to Azure Container Apps using an automated GitHub Actions workflow.
 
