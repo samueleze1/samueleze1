@@ -76,6 +76,27 @@ An end-to-end Azure infrastructure deployment project built using Azure CLI, fea
 
 ---
 
+## 🚀 Azure App Service Deployment Slots — Release Safely
+
+A hands-on Azure deployment project demonstrating safer application releases with Azure App Service deployment slots. Deployed a Node.js 22 application, tested a new version in staging, performed blue-green slot swaps, practised rollback, and configured a 10% canary traffic split.
+
+**What I implemented:**
+- Created and configured an Azure Linux Web App using Azure CLI.
+- Created a staging deployment slot and configured slot-specific application settings.
+- Deployed application updates using ZIP deployment.
+- Tested production and staging independently before swapping slots.
+- Performed a blue-green release and rollback using deployment slot swaps.
+- Routed 10% of production traffic to staging and tested 30 requests (27 production responses and 3 staging responses).
+- Cleared traffic-routing rules and deleted the Azure resource group after the exercise.
+
+**Technologies:** Microsoft Azure, Azure App Service, Deployment Slots, Azure CLI, Node.js 22, Git, GitHub, Bash, PowerShell.
+
+**Evidence:** The repository includes project notes, Azure CLI commands, and screenshots of deployment, testing, rollback, canary routing, and cleanup.
+
+🔗 [Project Repository](https://github.com/samueleze1/lab-azure-compute-5-release-safely)
+
+---
+
 ## 🐳 Simple Container Lab
 
 A hands-on project focused on containerizing a Node.js application with Docker and managing the project with Git version control.
