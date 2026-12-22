@@ -144,8 +144,7 @@ Repository: https://github.com/samueleze1/YAML-Architect.git
 
 ---
 
-
-###  PipeIt Weekend – CI/CD Pipeline Automation
+### PipeIt Weekend – CI/CD Pipeline Automation
 
 **Training Provider:** SKILL.SCH
 
@@ -166,7 +165,7 @@ Built a CI/CD pipeline using GitHub Actions as part of the PipeIt Weekend practi
 
 ---
 
-###  ShipIt Weekend – Automated Azure Deployment
+### ShipIt Weekend – Automated Azure Deployment
 
 Built and deployed a containerised Python application to Azure Container Apps using an automated GitHub Actions workflow.
 
@@ -183,25 +182,22 @@ Built and deployed a containerised Python application to Azure Container Apps us
 - [Project Repository](https://github.com/samueleze1/shipit-app)
 - [ShipIt Certificate – SKILL.SCH](https://skill-sch.com/certificate/shipit-f3ab4939804b)
 
-
-
-
 ---
 
 # 🤝 Open Source Contributions
 
 I actively contribute to open-source projects to gain real-world development experience, collaborate with maintainers, and improve my engineering skills.
 
-## 🟢 Merged Contributions
+## Merged Contributions
 
 ---
 
-## 🔧 RedoSan-Authenticity
+## RedoSan-Authenticity
 
 ### PR #537 — ESLint DOM Types & CDN Imports
 
 **Issue:** #527  
-**Status:** ✅ Merged — October 6, 2026
+**Status:** Merged — October 6, 2026
 
 Contributed a code-level ESLint configuration improvement to eliminate warnings caused by standard browser DOM/WebCrypto types and legitimate browser ESM imports from CDNs.
 
@@ -225,11 +221,11 @@ Contributed a code-level ESLint configuration improvement to eliminate warnings 
 
 ---
 
-## 🇯🇵 Kana Dojo
+## Kana Dojo
 
 ### PR #30979 — Video Game Quote Contribution
 
-**Status:** ✅ Merged — September 26, 2026
+**Status:** Merged — September 26, 2026
 
 Contributed a Japanese video-game quote to the project's learning content.
 
@@ -246,11 +242,11 @@ Contributed a Japanese video-game quote to the project's learning content.
 
 ---
 
-## 📍 PinpointPro
+## PinpointPro
 
 ### PR #5 — CONTRIBUTORS.md Update
 
-**Status:** ✅ Merged — July 2, 2026
+**Status:** Merged — July 2, 2026
 
 * Added my details to the project's `CONTRIBUTORS.md` as a Phase 2 Project Contributor
 * Helped maintain accurate contributor records and acknowledge community participation
@@ -259,32 +255,33 @@ Contributed a Japanese video-game quote to the project's learning content.
 
 ---
 
-# 🎓 Microsoft Applied Skills
+# Microsoft Applied Skills
 
-| Credential                                                   | Status      |
-| ------------------------------------------------------------ | ----------- |
+| Credential | Status |
+| --- | --- |
 | [Get Started with Azure Management Tasks](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/E48296270708B0F1?sharingId=20E65231C26DBE10) | Completed |
 | [Secure Storage for Azure Files and Azure Blob Storage](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/20E40441341DA492?sharingId=20E65231C26DBE10) | Completed |
 | [Get Started with Cloud Security and Monitoring Tasks](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/7A412867812E14DD?sharingId=20E65231C26DBE10) | Completed |
 | [Get Started with Identities and Access Using Microsoft Entra](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/5F971052505551C2?sharingId=20E65231C26DBE10) | Completed |
+| [Implement security through a pipeline using Azure DevOps](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/53C5D11BA013521E?sharingId=20E65231C26DBE10) | Completed |
 
 ---
 
-# 📚 Currently Learning
+# Currently Learning
 
-* ☁️ Microsoft Azure Administration
-* 🐳 Docker & Containerization
-* ⚙️ DevOps Engineering
-* 🔄 CI/CD
-* 🐧 Linux Administration
-* ☸️ Kubernetes
-* 🏗️ Infrastructure as Code
-* 🔐 Cloud Security
-* 🌍 Open Source Development
+* Microsoft Azure Administration
+* Docker & Containerization
+* DevOps Engineering
+* CI/CD
+* Linux Administration
+* Kubernetes
+* Infrastructure as Code
+* Cloud Security
+* Open Source Development
 
 ---
 
-# 📈 GitHub Statistics
+# GitHub Statistics
 
 ![Samuel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=samueleze1\&show_icons=true\&theme=default)
 
@@ -292,7 +289,7 @@ Contributed a Japanese video-game quote to the project's learning content.
 
 ---
 
-# 🎯 2026 Goals
+# 2026 Goals
 
 * [ ] Build real-world cloud projects
 * [ ] Make meaningful Open Source contributions
@@ -305,6 +302,6 @@ Contributed a Japanese video-game quote to the project's learning content.
 
 ---
 
-⭐ **Thank you for visiting my profile!**
+Thank you for visiting my profile!
 
-### Keep learning. Keep building. Keep contributing. 🚀
+Keep learning. Keep building. Keep contributing.
