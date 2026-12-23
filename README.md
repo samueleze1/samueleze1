@@ -264,6 +264,7 @@ Contributed a Japanese video-game quote to the project's learning content.
 | [Get Started with Cloud Security and Monitoring Tasks](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/7A412867812E14DD?sharingId=20E65231C26DBE10) | Completed |
 | [Get Started with Identities and Access Using Microsoft Entra](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/5F971052505551C2?sharingId=20E65231C26DBE10) | Completed |
 | [Implement security through a pipeline using Azure DevOps](https://learn.microsoft.com/api/credentials/share/en-us/samueleze-7111/53C5D11BA013521E?sharingId=20E65231C26DBE10) | Completed |
+| [Deploy cloud-native apps using Azure Container Apps](https://learn.microsoft.com/en-us/users/samueleze-7111/credentials/b927fa4e20c81c09) | Completed |
 
 ---
 
