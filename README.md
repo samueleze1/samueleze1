@@ -13,7 +13,7 @@ Welcome to my GitHub profile! I'm passionate about learning new technologies, bu
 * 🤝 I'm actively looking to collaborate on **Open Source Projects**
 * 💬 Ask me about **Programming, Cloud, Linux, Git, Docker, or DevOps**
 * 🎯 My goal is to build a strong career as a **Cloud & DevOps Engineer**
-* 📫 Reach me at **[sammie4jarah@gmail.com](mailto:sammie4jarah@gmail.com)**
+* 📫 Reach me at **[samuel.eze.dev@gmail.com](mailto:samuel.eze.dev@gmail.com)**
 
 ---
 
