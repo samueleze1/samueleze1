@@ -184,6 +184,30 @@ Built and deployed a containerised Python application to Azure Container Apps us
 
 ---
 
+## ☁️ 2026 Cloud & DevOps Capstone
+
+Built and deployed a Node.js/Express application to practise an end-to-end container delivery workflow. The project uses automated validation, Docker image publishing and deployment verification.
+
+**What I implemented:**
+- Created a Node.js/Express application with `/`, `/health` and `/version` endpoints.
+- Added automated tests and GitHub Actions validation for pushes and pull requests.
+- Built a Docker image using Node.js 24 Alpine and configured the container to run as a non-root user.
+- Published versioned Docker images to GitHub Container Registry (GHCR).
+- Automated deployment to Render using a deploy hook stored in GitHub Secrets.
+- Verified deployments by checking the deployed commit version through `/version` and confirming service health through `/health`.
+- Used a separate branch and pull request to demonstrate how a failing check prevents an invalid change from passing validation.
+
+**Technologies:** Node.js, Express, Docker, Git, GitHub Actions, GitHub Container Registry (GHCR), Render, JavaScript.
+
+**Project documentation:** Technical report, architecture diagram, test results, troubleshooting, and deployment/security notes are included in the repository.
+
+**Links:**
+- [Project Repository](https://github.com/samueleze1/2026-cloud-devops-capstone)
+- [Live Application](https://two026-cloud-devops-capstone-latest.onrender.com)
+
+
+---
+
 # 🤝 Open Source Contributions
 
 I actively contribute to open-source projects to gain real-world development experience, collaborate with maintainers, and improve my engineering skills.
